@@ -13,3 +13,7 @@ Feito isso, o cliente (_WebRetriever_) será orientado a digitar o nome do arqui
 Se o input do cliente for `null` (somente o \n), a conexão é encerrada em cada uma das classes.
 
 Além disso, setando as portas corretas, o _WebServer e WebRetriever_ conseguem funcionar também sem o _Proxy_.
+
+## Link para o vídeo
+
+<https://youtu.be/rysX45Ze6Vo>
